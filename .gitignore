@@ -1,0 +1,7 @@
+.DS_STORE
+*.swp
+*.swo
+*.md.html
+*.sublime-project
+*.sublime-workspace
+node_modules
